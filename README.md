@@ -47,7 +47,7 @@ $ apk add python3
 
 ▶️ START THE GAME
 
-python3 cybersnake.py
+$ python3 cybersnake.py
 
 🎮 CONTROLS
 
